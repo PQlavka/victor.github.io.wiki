@@ -51,7 +51,7 @@ AJAX
   * [ ] <a target=”_blank” href="https://www.w3schools.com/jquery/jquery_examples.asp">📑 </a>
 <a target=”_blank” href="https://www.w3schools.com/jquery/trysel.asp">💻</a>
 JQUERY
-  * [ ] <a target=”_blank” href="https://www.w3schools.com/js/js_json_objects.asp">📑 </a>
+  * [X] <a target=”_blank” href="https://www.w3schools.com/js/js_json_objects.asp">📑 </a>
 <a target=”_blank” href="https://www.w3schools.com/js/tryit.asp?filename=tryjson_object_loop">💻</a>
 JSON
   * [x] [💬](https://habr.com/ru/post/215605/) паттерны и
